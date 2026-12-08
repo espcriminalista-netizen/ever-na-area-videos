@@ -1,4 +1,4 @@
-# Estúdio do Ever na Área (teste)
+# Estúdio do Ever na Área
 
 Código que produz os vídeos do canal Ever na Área (@evernaarea). Vídeos prontos NÃO ficam aqui.
 
