@@ -1,0 +1,237 @@
+# Anexos {.parte}
+
+# Anexo A. Checklists {.cap}
+
+## Trinta dias antes
+
+::: check
+- Li todos os relatos na ordem em que nasceram.
+- Pedi acesso ao que é mencionado e não está nos autos.
+- Requeri preservação de imagens e registros.
+- Ouvi o cliente e registrei as orientações por escrito.
+- Defini a frase-mestra.
+- Comecei a matriz de versões.
+- Avaliei assistente técnico e quesitos.
+:::
+
+## Sete dias antes
+
+::: check
+- Escolhi de três a cinco temas.
+- Montei os blocos, com fonte e parada.
+- Passei cada pergunta pelo filtro: fato, fonte, finalidade, forma.
+- Ensaiei com um colega.
+- Cortei um terço.
+- Conferi a vigência das leis e a redação oficial dos julgados.
+:::
+
+## Na véspera
+
+::: check
+- Imprimi a folha única e o roteiro.
+- Marquei as páginas e os minutos.
+- Testei áudio, vídeo e acesso.
+- Revi o modelo de protesto.
+- Li em voz alta as perguntas que **não** farei.
+:::
+
+## Na sala
+
+::: check
+- Conversei com o cliente antes do início.
+- Anotei o minuto de cada resposta importante.
+- Registrei indeferimentos e protestos.
+- Consultei o cliente antes de encerrar.
+- Requeri diligências (art. 402 do CPP).
+- Li o termo antes do encerramento.
+:::
+
+# Anexo B. Matriz de versões {.cap}
+
+Preencha com as palavras exatas, entre aspas, e a folha ou o minuto. Escreva "nada consta" no silêncio.
+
+| Ponto | 1ª notícia | Boletim | Delegacia | Saúde / laudo | Juízo | Classe |
+|---|---|---|---|---|---|---|
+| Data e hora | | | | | | |
+| Local | | | | | | |
+| Luz e distância | | | | | | |
+| Descrição do autor | | | | | | |
+| Origem do nome | | | | | | |
+| Sequência | | | | | | |
+| Violência ou ameaça | | | | | | |
+| Pessoas presentes | | | | | | |
+| Conduta posterior | | | | | | |
+
+**Classe:** A, relevante com documento; B, relevante sem documento; C, detalhe.
+
+**Movimentos:** P, permanência; + acréscimo; − supressão; ↑ conversão de dúvida em certeza.
+
+# Anexo C. Ficha do bloco {.cap}
+
+| Campo | Preenchimento |
+|---|---|
+| Tema | |
+| Objetivo, em uma frase | |
+| Fonte (folha ou minuto) | |
+| Pergunta 1 / resposta esperada | |
+| Pergunta 2 / resposta esperada | |
+| Pergunta 3 / resposta esperada | |
+| Pergunta 4 / resposta esperada | |
+| Se vier diferente | |
+| **Parada: não perguntar** | |
+| Minuto da resposta | |
+
+# Anexo D. Banco de perguntas {.cap}
+
+Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 3. O banco serve para lembrar temas, não para substituir o roteiro.
+
+## Percepção
+
+- *Havia alguma luz acesa?*
+- *A que distância a pessoa ficou?*
+- *Alguma coisa cobria o rosto dela?*
+- *Por quanto tempo foi possível olhar?*
+- *Para onde a senhora olhava naquele momento?*
+
+## Tempo
+
+- *O que estava acontecendo antes disso?*
+- *Como a senhora soube a hora?*
+- *Usou o telefone antes ou depois?*
+
+## Origem da identificação
+
+- *Já conhecia essa pessoa?*
+- *Em que momento soube o nome?*
+- *Quem disse o nome?*
+- *Viu alguma fotografia antes de ir à delegacia?*
+- *Quantas fotografias foram mostradas?*
+- *Disseram algo depois que a senhora indicou?*
+
+## Relatos anteriores
+
+- *Quem foi a primeira pessoa a saber?*
+- *Leu o termo antes de assinar?*
+- *Pediu alguma correção?*
+
+## Testemunhas indiretas
+
+- *O que o senhor viu pessoalmente?*
+- *O que soube porque lhe contaram?*
+- *Quem contou?*
+- *Que palavras ela usou?*
+
+## Investigador
+
+- *Que perguntas foram feitas à declarante?*
+- *Alguma imagem foi requisitada? Em que data?*
+- *Outras pessoas foram investigadas?*
+- *Como foi feito o reconhecimento?*
+
+## Perito
+
+- *O achado é compatível com mais de uma dinâmica?*
+- *A ausência de achado permite alguma conclusão?*
+- *O intervalo até o exame influencia o resultado?*
+- *Havia vestígio que não foi examinado?*
+
+# Anexo E. Modelos {.cap}
+
+Os modelos são pontos de partida. Adapte-os ao caso e confira os fundamentos na data do uso.
+
+## 1. Preservação de imagens
+
+::: modelo
+Ao responsável pelo estabelecimento *[nome]*.
+
+Na qualidade de advogado de *[nome]*, solicito a **preservação** das imagens captadas em *[data]*, entre *[hora]* e *[hora]*, pelas câmeras voltadas para *[local]*, por serem potencialmente relevantes a procedimento em curso.
+
+Solicito que o arquivo original seja mantido, sem edição, até requisição judicial ou entrega formal, e que se informe por escrito o prazo de armazenamento do sistema.
+
+*[Local, data, assinatura, OAB]*
+:::
+
+## 2. Requisição judicial de registros
+
+::: modelo
+Excelentíssimo Senhor Doutor Juiz de Direito da *[vara]*.
+
+*[Nome]*, por seu advogado, requer seja oficiado a *[condomínio, empresa ou operadora]* para que apresente *[registros de entrada e saída, imagens, dados]* referentes a *[data e intervalo]*.
+
+A diligência é **pertinente**, pois a denúncia situa o fato em *[hora e local]*; é **necessária**, porque a defesa não obteve os dados diretamente, conforme documento anexo; e é **urgente**, dado o risco de perda.
+
+Nestes termos, pede deferimento.
+:::
+
+## 3. Oposição ao reconhecimento irregular
+
+::: modelo
+A defesa se opõe à realização, em audiência, de reconhecimento sem observância do art. 226 do Código de Processo Penal: não houve descrição prévia, e o acusado será apresentado isoladamente. Subsidiariamente, requer que constem em ata as condições do ato, para posterior arguição de nulidade e exame de seu valor probatório.
+:::
+
+## 4. Perguntas complementares no depoimento especial
+
+::: modelo
+A defesa, nos termos do art. 12, IV, da Lei 13.431/2017, apresenta o seguinte bloco de perguntas complementares, com a respectiva finalidade, sem oposição a que o profissional as adapte (art. 12, V):
+
+1. *[pergunta]*. Finalidade: *[ponto]*.
+2. *[pergunta]*. Finalidade: *[ponto]*.
+
+Requer que eventual indeferimento seja fundamentado e consignado em ata, individualizando-se cada pergunta.
+:::
+
+## 5. Preliminar de cerceamento
+
+::: modelo
+**Preliminar. Cerceamento de defesa.** Em audiência, aos *[minuto]*, foi indeferida a pergunta *"[teor]"*. A defesa protestou, conforme ata.
+
+A pergunta tratava do fato narrado na denúncia, apoiava-se no documento de fls. *[X]* e não versava sobre a vida pessoal da declarante. O **prejuízo** é concreto: a resposta esclareceria *[ponto]*, sobre o qual não há outra prova e no qual se apoia a acusação.
+
+Requer o reconhecimento da nulidade, com a renovação do ato limitada ao ponto indeferido, ou, sucessivamente, que a lacuna não seja valorada contra o acusado.
+:::
+
+## 6. Orientação ao cliente
+
+::: modelo
+Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *[nome]*; cumprir integralmente as medidas em vigor; não apagar mensagens, arquivos ou registros; e não publicar sobre o caso. Fui informado de que perguntas sobre a vida pessoal da declarante não serão feitas pela defesa e das razões jurídicas dessa decisão.
+
+*[Local, data, assinatura]*
+:::
+
+# Anexo F. Fontes citadas {.cap}
+
+## Legislação
+
+- Constituição da República, art. 5º, LV, LVI e LVII.
+- Código de Processo Penal: arts. 155, 156, 158 a 159, 158-A a 158-F, 201, 203, 209, 212, 217, 226, 382, 384, 386, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
+- Código Penal: arts. 14, 15, 25, 121-A, 147, 157, 158, 213, 217-A, 225, 234-B, 344 e 345.
+- Lei 8.906/1994, Estatuto da Advocacia.
+- Lei 11.340/2006, Lei Maria da Penha.
+- Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
+- Lei 14.245/2021, que incluiu os arts. 400-A e 474-A no CPP.
+- Lei 14.994/2024.
+- Resoluções CNJ 299/2019, 484/2022 e 492/2023.
+- Provimento 188/2018 do Conselho Federal da OAB.
+
+## Jurisprudência
+
+- STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Súmula 279; Súmula Vinculante 14.
+- STJ: HC 598.886/SC; Tema 1.258; Súmulas 7, 542, 588, 589 e 593.
+
+## Psicologia do testemunho e protocolos
+
+- BARTLETT, Frederic C. *Remembering: a study in experimental and social psychology*. 1932.
+- LOFTUS, Elizabeth F.; PALMER, John C. *Reconstruction of automobile destruction: an example of the interaction between language and memory*. 1974.
+- STEIN, Lilian Milnitsky (coord.). *Avanços científicos em Psicologia do Testemunho aplicados ao Reconhecimento Pessoal e aos Depoimentos Forenses*. Série Pensando o Direito, Ministério da Justiça, 2015.
+- WELLS, Gary L.; BRADFIELD, Amy L. *"Good, you identified the suspect": feedback to eyewitnesses distorts their reports of the witnessing experience*. 1998.
+- CNJ. *Protocolo para Julgamento com Perspectiva de Gênero*.
+- CNJ e Childhood Brasil. *Protocolo Brasileiro de Entrevista Forense com Crianças e Adolescentes Vítimas ou Testemunhas de Violência*.
+
+::: conferir
+**Antes de publicar**
+
+1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 3 pela redação oficial das teses.
+2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 11.
+3. Capítulo 13: localizar o julgado do STJ sobre oitiva para retratação.
+4. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
+:::
