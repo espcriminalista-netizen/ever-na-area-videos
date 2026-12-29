@@ -279,7 +279,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - Lei 13.709/2018, proteção de dados.
 - Lei 13.432/2017, detetive particular.
 - Lei 8.906/1994, Estatuto da Advocacia.
-- Lei 11.340/2006, violência doméstica e familiar contra a mulher.
+- Lei 11.340/2006, Lei Maria da Penha.
 - Lei 12.318/2010, alienação parental, alterada pela Lei 14.340/2022.
 - Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
 - Lei 14.245/2021, que incluiu os arts. 400-A e 474-A no CPP.
