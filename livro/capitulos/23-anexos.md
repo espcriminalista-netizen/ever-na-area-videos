@@ -14,6 +14,7 @@
 - Localizei o marco zero.
 - Escrevi o plano de investigação defensiva.
 - Visitei o local, no mesmo horário do fato.
+- Conferi a cadeia de custódia de cada vestígio.
 - Avaliei assistente técnico e quesitos.
 :::
 
@@ -95,7 +96,7 @@ Preencha com as palavras exatas, entre aspas, e a folha ou o minuto. Escreva "na
 
 # Anexo D. Banco de perguntas {.cap}
 
-Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 8. O banco serve para lembrar temas, não para substituir o roteiro.
+Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 9. O banco serve para lembrar temas, não para substituir o roteiro.
 
 ## Percepção
 
@@ -258,7 +259,21 @@ A pergunta tratava do fato narrado na denúncia, apoiava-se no documento de fls.
 Requer o reconhecimento da nulidade, com a renovação do ato limitada ao ponto indeferido, ou, sucessivamente, que a lacuna não seja valorada contra o acusado.
 :::
 
-## 9. Orientação ao cliente
+## 9. Impugnação por quebra da cadeia de custódia
+
+::: modelo
+A defesa impugna o *[vestígio]*, pelos fatos seguintes, extraídos dos próprios autos:
+
+1. em *[data]*, foi apreendido sem *[lacre, individualização]* (fls. *[X]*);
+2. entre *[data]* e *[data]*, não há registro de quem o guardou ou acessou;
+3. foi recebido pela perícia *[sem lacre, com numeração divergente]* (fls. *[Y]*).
+
+Foram descumpridos os arts. 158-B e 158-D do Código de Processo Penal. O **prejuízo** é concreto: não é possível afirmar que *[identidade ou integridade]*, e a acusação se vale desse vestígio para demonstrar *[ponto controvertido]*.
+
+Requer: a) a exclusão da prova e das que dela derivam (art. 157, § 1º); b) sucessivamente, que não seja valorada como corroboração; c) ainda sucessivamente, a juntada da ficha de acompanhamento e a perícia no original, com acesso integral à defesa e ao assistente técnico.
+:::
+
+## 10. Orientação ao cliente
 
 ::: modelo
 Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *[nome]*; cumprir integralmente as medidas em vigor; não apagar mensagens, arquivos ou registros; e não publicar sobre o caso. Fui informado de que perguntas sobre a vida pessoal da declarante não serão feitas pela defesa e das razões jurídicas dessa decisão.
@@ -282,6 +297,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - Lei 11.340/2006, Lei Maria da Penha.
 - Lei 12.318/2010, alienação parental, alterada pela Lei 14.340/2022.
 - Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
+- Lei 13.964/2019, que incluiu os arts. 158-A a 158-F no Código de Processo Penal.
 - Lei 13.104/2015, que criou a qualificadora do feminicídio.
 - Lei 14.245/2021, que incluiu os arts. 400-A e 474-A no CPP.
 - Lei 14.994/2024, que tornou o feminicídio crime autônomo.
@@ -292,6 +308,8 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ## Jurisprudência
 
 - STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Tema 237; Súmula 279; Súmula Vinculante 14.
+- STF, cadeia de custódia: RHC 253.173-AgR.
+- STJ, cadeia de custódia: HC 574.103; HC 653.515/RJ; HC 739.866; HC 1.014.212/ES (AgRg); RHC 143.169/RJ (AgRg); RHC 181.064/PA (AgRg); RHC 205.441/GO; RHC 211.318/MT (AgRg); RHC 218.358/PI; REsp 1.825.022/MG; REsp 2.024.992/SP; AREsp 2.967.267/SC (AgRg); AREsp 3.126.435/MT.
 - STJ: HC 598.886/SC; Temas 1.121, 1.258 e 1.260; Súmulas 7, 542, 588, 589 e 593.
 
 ## Psicologia do testemunho e protocolos
@@ -316,11 +334,12 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ::: conferir
 **Antes de publicar**
 
-1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 8 pela redação oficial das teses.
-2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 16. Tema 1.121: conferir a tese citada no Capítulo 17.
-3. Capítulo 17: localizar o julgado do STJ sobre oitiva para retratação; conferir a Lei 12.318/2010, com a redação da Lei 14.340/2022, e os fatos do caso Escola Base.
-4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4, 16, 17 e 19.
+1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 9 pela redação oficial das teses.
+2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 17. Tema 1.121: conferir a tese citada no Capítulo 18.
+3. Capítulo 18: localizar a referência do julgado da Sexta Turma do STJ de março de 2025 sobre oitiva para retratação; conferir a Lei 12.318/2010, com a redação da Lei 14.340/2022, e os fatos do caso Escola Base.
+4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4, 17, 18 e 20.
 5. Provimento 188/2018 da OAB: conferir o texto antes de aplicar os Capítulos 5 a 7.
-6. Capítulo 19: transcrever as teses do Tema 1.260 e verificar o andamento da repercussão geral no STF; conferir a pena e a redação do art. 121-A.
-7. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
+6. Capítulo 20: transcrever as teses do Tema 1.260 e verificar o andamento da repercussão geral no STF; conferir a pena e a redação do art. 121-A.
+7. Capítulo 8: ler o inteiro teor de cada julgado; completar a pesquisa nas Turmas de Direito Penal do TJPA, inclusive a apelação 0802489-57.2021.8.14.0201, citada em artigo como caso de anulação.
+8. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
 :::

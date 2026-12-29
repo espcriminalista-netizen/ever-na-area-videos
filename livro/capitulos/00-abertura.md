@@ -38,7 +38,7 @@ Ninguém ali quis fazer mal a Tício. Ninguém ali quis fazer mal a Mévia. E, n
 
 O advogado que olhar só para o dedo vai atacar a criança. Este livro ensina a olhar para cima, seguir o fio e encontrar a mão.
 
-Mévia e Tício voltam no Capítulo 17.
+Mévia e Tício voltam no Capítulo 18.
 
 # Antes de começar {.pre}
 
@@ -73,8 +73,8 @@ O leitor notará que a capa diz "palavra da vítima". É de propósito. Essa é 
 | Prazo até a audiência | O que ler | O que fazer |
 |---|---|---|
 | 30 dias ou mais | O livro inteiro, na ordem | Linha da contaminação, matriz de versões, requerimentos de prova, roteiro completo |
-| 7 dias | Capítulos 4 a 15 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
-| 24 horas | Capítulos 8, 12 e 15, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
+| 7 dias | Capítulos 4 a 16 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
+| 24 horas | Capítulos 9, 13 e 16, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
 
 # A primeira audiência {.pre}
 
