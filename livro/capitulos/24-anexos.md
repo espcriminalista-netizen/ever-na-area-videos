@@ -310,6 +310,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Tema 237; Súmula 279; Súmula Vinculante 14.
 - STF, cadeia de custódia: HC 214.908/DF; ARE 1.343.875 AgR; RHC 253.173-AgR.
 - STJ, cadeia de custódia: HC 574.103; HC 653.515/RJ; HC 739.866; HC 1.014.212/ES (AgRg); RHC 143.169/RJ (AgRg); RHC 181.064/PA (AgRg); RHC 205.441/GO; RHC 211.318/MT (AgRg); RHC 218.358/PI; REsp 1.825.022/MG; REsp 2.024.992/SP; AREsp 2.841.690/SP (AgRg); AREsp 2.944.868/GO (AgRg); AREsp 2.967.267/SC (AgRg); AREsp 3.126.435/MT.
+- STJ, ônus e prova: AREsp 1.940.381/AL; Tema 1.202.
 - TJPA, cadeia de custódia: apelações 0800690-66.2023.8.14.0020, 0802489-57.2021.8.14.0201, 0803848-40.2024.8.14.0006, 0813109-08.2024.8.14.0401, 0808228-22.2023.8.14.0401, 0811867-35.2024.8.14.0006 e 0800645-92.2021.8.14.0065; recurso em sentido estrito 0000381-33.2017.8.14.0006; embargos 0011355-06.2020.8.14.0401; HC 0805597-47.2023.8.14.0000. Portal de jurisprudência do Tribunal.
 - STJ: HC 598.886/SC; Temas 1.121, 1.258 e 1.260; Súmulas 7, 542, 588, 589 e 593.
 
