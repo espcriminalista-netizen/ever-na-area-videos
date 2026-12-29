@@ -61,5 +61,3 @@ m=Image.new('RGB',(2*1000+150,1500+170),'#dcdcdc'); d=ImageDraw.Draw(m); ft=Imag
 for i,k in enumerate(('E1','E2')):
     X=50+i*1050; m.paste(Image.open(D/f'capa-{k}.png').convert('RGB').resize((1000,1500)),(X,50)); d.text((X+500,1610),k,fill='#222',font=ft,anchor='mm')
 m.save(D/'comparacao-dedo.png')
-# capa aprovada: E2
-(D.parent/'capa.html').write_text((D/'capa-E2.html').read_text(encoding='utf8').replace('../fontes/','fontes/'),encoding='utf8')
