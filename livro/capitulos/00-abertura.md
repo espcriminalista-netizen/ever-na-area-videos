@@ -60,7 +60,7 @@ O tratamento será "o senhor", porque é assim que a sala de audiências costuma
 
 Três avisos sobre o que vem a seguir.
 
-**As histórias são fictícias, e os nomes avisam.** Tício, Mévio, Semprônio, Estico e Pânfilo povoam os exemplos dos juristas romanos há quase dois mil anos, e ainda hoje brigam, compram e devem nos manuais e nas provas de Direito. Agério e Negídio vêm das fórmulas do processo romano, em que designavam quem demandava e quem negava. Aos demais, homens e mulheres, dei nomes da Roma antiga que quase ninguém usa hoje: Mévia, Semprônia, Calpúrnia, Volúmnia, Vetúria. Nenhum deles representa pessoa ou processo real.
+**As histórias são fictícias, e os nomes avisam.** Tício, Mévio, Semprônio, Estico e Pânfilo povoam os exemplos dos juristas romanos há quase dois mil anos, e ainda hoje brigam, compram e devem nos manuais e nas provas de Direito. Agério e Negídio vêm das fórmulas do processo romano, em que designavam quem demandava e quem negava. Aos demais, homens e mulheres, dei nomes da Roma antiga que quase ninguém usa hoje: Mévia, Semprônia, Calpúrnia, Volúmnia, Vetúria. Nenhum deles representa pessoa ou processo real. As únicas pessoas reais citadas são os pesquisadores cujos estudos servem de base ao texto.
 
 **O direito não é fictício.** Leis, súmulas e julgados citados existem fora destas páginas. Onde a redação oficial precisa ser confirmada antes de ir para uma petição, o texto avisa. Lei muda e jurisprudência também: confira sempre a versão vigente na data do seu ato.
 
