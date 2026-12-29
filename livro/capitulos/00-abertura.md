@@ -60,7 +60,7 @@ O tratamento será "o senhor", porque é assim que a sala de audiências costuma
 
 Três avisos sobre o que vem a seguir.
 
-**As histórias são fictícias, e os nomes avisam.** Tício, Mévio, Semprônio, Caio, Estico e Pânfilo povoam os exemplos dos juristas romanos há quase dois mil anos, e ainda hoje brigam, compram e devem nos manuais e nas provas de Direito. Aulo e Numério vêm das fórmulas do processo romano, em que *Aulo Agério* era o nome dado a quem demandava e *Numério Negídio*, a quem negava. As mulheres seguem a mesma tradição romana: Mévia, Semprônia, Cornélia, Névia, Pompônia, Fúlvia, Licínia, Lélia e Aurélia. Nenhum deles representa pessoa ou processo real.
+**As histórias são fictícias, e os nomes avisam.** Tício, Mévio, Semprônio, Estico e Pânfilo povoam os exemplos dos juristas romanos há quase dois mil anos, e ainda hoje brigam, compram e devem nos manuais e nas provas de Direito. Agério e Negídio vêm das fórmulas do processo romano, em que designavam quem demandava e quem negava. Aos demais, homens e mulheres, dei nomes da Roma antiga que quase ninguém usa hoje: Mévia, Semprônia, Calpúrnia, Volúmnia, Vetúria. Nenhum deles representa pessoa ou processo real.
 
 **O direito não é fictício.** Leis, súmulas e julgados citados existem fora destas páginas. Onde a redação oficial precisa ser confirmada antes de ir para uma petição, o texto avisa. Lei muda e jurisprudência também: confira sempre a versão vigente na data do seu ato.
 
@@ -81,17 +81,17 @@ O leitor notará que a capa diz "palavra da vítima". É de propósito. Essa é 
 ::: cena
 **14h10**
 
-O Dr. Aulo pousou a pasta verde sobre a mesa e não a abriu. Não precisava. Tinha ensaiado.
+O Dr. Agério pousou a pasta verde sobre a mesa e não a abriu. Não precisava. Tinha ensaiado.
 
 Do outro lado da tela, Semprônia bebeu água. A promotora anotava alguma coisa na margem da denúncia. O juiz conferiu o relógio da parede, que marcava dez minutos a menos, e autorizou o início.
 
-Semprônia contou o que lembrava. A festa no apartamento de Fúlvia. A música. O cansaço. O quarto escuro, onde se deitara por alguns minutos. O peso de alguém. A porta que bateu depois. Contou devagar e, quando terminou, ninguém falou por alguns segundos.
+Semprônia contou o que lembrava. A festa no apartamento de Calpúrnia. A música. O cansaço. O quarto escuro, onde se deitara por alguns minutos. O peso de alguém. A porta que bateu depois. Contou devagar e, quando terminou, ninguém falou por alguns segundos.
 
-A acusação dizia que o homem era Caio, a quem ela conhecera naquela noite.
+A acusação dizia que o homem era Negídio, a quem ela conhecera naquela noite.
 
 — A defesa tem perguntas?
 
-Aulo sorriu de leve.
+Agério sorriu de leve.
 
 — A senhora foi à festa por vontade própria?
 
@@ -115,26 +115,26 @@ Silêncio.
 
 — Sem mais perguntas, Excelência.
 
-Aulo achou que tinha vencido.
+Agério achou que tinha vencido.
 
-E venceu. Oito meses depois veio a absolvição. No corredor do fórum, Caio chorou no ombro dele.
+E venceu. Oito meses depois veio a absolvição. No corredor do fórum, Negídio chorou no ombro dele.
 
 Depois, o tribunal anulou a audiência, a sentença e o abraço.
 :::
 
 Na pasta que ninguém abriu havia duas mensagens de celular.
 
-A primeira, das 0h41, fora enviada por Caio à dona da casa: *"Já em casa. Obrigado pela festa."*
+A primeira, das 0h41, fora enviada por Negídio à dona da casa: *"Já em casa. Obrigado pela festa."*
 
 A segunda, das 0h58, fora enviada por Semprônia a uma amiga: *"Ainda na sala com o pessoal. Vou ficar mais um pouco."*
 
 A denúncia situava o crime entre uma hora e uma e meia da madrugada.
 
-Pense no que isso significa. Se as mensagens fossem autênticas e exatas, Semprônia podia estar dizendo a verdade sobre tudo o que sofreu, e Caio podia ser inocente. As duas coisas ao mesmo tempo. Ninguém precisava ser humilhado para que essa dúvida entrasse no processo.
+Pense no que isso significa. Se as mensagens fossem autênticas e exatas, Semprônia podia estar dizendo a verdade sobre tudo o que sofreu, e Negídio podia ser inocente. As duas coisas ao mesmo tempo. Ninguém precisava ser humilhado para que essa dúvida entrasse no processo.
 
-Aulo tinha a pergunta que podia absolver. Preferiu a que podia ferir.
+Agério tinha a pergunta que podia absolver. Preferiu a que podia ferir.
 
-O preço foi pago por todos. Caio perdeu uma absolvição e voltou a ser réu. Semprônia teve de contar tudo outra vez. E, se o homem do quarto era outro, ele ganhou mais alguns anos de sossego.
+O preço foi pago por todos. Negídio perdeu uma absolvição e voltou a ser réu. Semprônia teve de contar tudo outra vez. E, se o homem do quarto era outro, ele ganhou mais alguns anos de sossego.
 
 ::: interrogatorio
 Agora é a sua vez. Responda apenas sim ou não.
