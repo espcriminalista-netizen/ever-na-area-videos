@@ -5,33 +5,33 @@
 @font-face{font-family:A;src:url(fontes/archivo-narrow-latin-400-normal.woff2)}
 @font-face{font-family:A;src:url(fontes/archivo-narrow-latin-700-normal.woff2);font-weight:700}
 @page{size:140mm 210mm;margin:20mm 18mm 20mm 18mm;@bottom-center{content:counter(page);font:9pt G;color:#555}}
-@page parte{margin:0;background:#123c33;@bottom-center{content:none}}
+@page parte{margin:0;background:#762417;@bottom-center{content:none}}
 @page limpa{@bottom-center{content:none}}
 *{box-sizing:border-box}
 body{margin:0;font:11.6pt/1.46 G,serif;color:#1c1c1a;hyphens:auto;-webkit-print-color-adjust:exact}
 p{margin:0 0 .62em;orphans:2;widows:2}
-h1{font:400 25pt/1.12 G;color:#123c33;margin:16mm 0 9mm;break-before:page;break-after:avoid;hyphens:none;text-wrap:balance}
-h1.parte{page:parte;height:209mm;margin:0;padding:78mm 18mm 0;color:#f3efe4;font-size:31pt;break-after:page}
-h2{font:700 13.5pt/1.25 A;color:#123c33;margin:1.5em 0 .5em;break-after:avoid;hyphens:none}
+h1{font:400 25pt/1.12 G;color:#762417;margin:16mm 0 9mm;break-before:page;break-after:avoid;hyphens:none;text-wrap:balance}
+h1.parte{page:parte;height:209mm;margin:0;padding:78mm 18mm 0;color:#fbf3e4;font-size:31pt;break-after:page}
+h2{font:700 13.5pt/1.25 A;color:#762417;margin:1.5em 0 .5em;break-after:avoid;hyphens:none}
 h3{font:700 11.5pt/1.3 A;margin:1.2em 0 .4em;break-after:avoid;hyphens:none}
 ul,ol{margin:.2em 0 .8em;padding-left:1.35em}li{margin:.16em 0}li p{margin:0}
 blockquote{margin:.6em 0 .9em 1.4em}blockquote p{margin:0 0 .3em}
 table{width:100%;border-collapse:collapse;font:9.3pt/1.32 A;margin:.7em 0 1.2em;hyphens:none}
-th{text-align:left;border-bottom:1.2pt solid #123c33;color:#123c33;padding:4pt 5pt;vertical-align:bottom}
+th{text-align:left;border-bottom:1.2pt solid #762417;color:#762417;padding:4pt 5pt;vertical-align:bottom}
 td{border-bottom:.4pt solid #b9b5a6;padding:4pt 5pt;vertical-align:top}tr{break-inside:avoid}thead{display:table-header-group}
 td:empty{height:6mm}
-.interrogatorio{font-style:italic;font-size:13.5pt;line-height:1.35;color:#123c33;margin:0 0 9mm;padding-right:12mm}
+.interrogatorio{font-style:italic;font-size:13.5pt;line-height:1.35;color:#762417;margin:0 0 9mm;padding-right:12mm}
 .interrogatorio p{margin:0 0 .5em}
 .cena{margin:1em 0 1.3em;font-size:12pt}
 .cena+p{margin-top:1.2em}
 .caixa,.resumo,.check,.modelo,.conferir{padding:9pt 11pt;margin:1.1em 0;break-inside:avoid;font-size:10.8pt}
-.caixa{background:#e6ece6}.resumo{background:#123c33;color:#f3efe4}.check{border:.8pt solid #123c33}
-.modelo{background:#f3efe4}.conferir{background:#fbe9c3}
+.caixa{background:#f5e8e0}.resumo{background:#762417;color:#fbf3e4}.check{border:.8pt solid #762417}
+.modelo{background:#fbf3e4}.conferir{background:#fbe9c3}
 .caixa>:last-child,.resumo>:last-child,.check>:last-child,.modelo>:last-child,.conferir>:last-child{margin-bottom:0}
 .check ul{list-style:none;padding:0}.check ul li{padding-left:16pt;position:relative}
-.check ul li:before{content:"";position:absolute;left:0;top:3.4pt;width:7.5pt;height:7.5pt;border:.8pt solid #123c33}
+.check ul li:before{content:"";position:absolute;left:0;top:3.4pt;width:7.5pt;height:7.5pt;border:.8pt solid #762417}
 .rosto{page:limpa;break-after:page;padding-top:52mm;text-align:left}
-.rosto .t{font:400 36pt/1.02 G;color:#123c33}.rosto .s{hyphens:none;font-size:14pt;line-height:1.35;margin-top:9mm}
+.rosto .t{font:400 36pt/1.02 G;color:#762417}.rosto .s{hyphens:none;font-size:14pt;line-height:1.35;margin-top:9mm}
 .cred{page:limpa;break-after:page;padding-top:105mm;font-size:9.8pt}
 .sum{page:limpa}.sum h1{margin-top:0;margin-bottom:4mm}
-.sum div{display:flex;justify-content:space-between;gap:8mm;margin:.12em 0;line-height:1.2;font-size:10.8pt}.sum .sp{font:700 10.5pt A;color:#123c33;margin-top:.6em}
+.sum div{display:flex;justify-content:space-between;gap:8mm;margin:.12em 0;line-height:1.2;font-size:10.8pt}.sum .sp{font:700 10.5pt A;color:#762417;margin-top:.6em}

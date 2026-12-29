@@ -16,8 +16,8 @@ for(const [i,o] of [['_livro.html','_livro.pdf'],['capa.html','_capa.pdf']]){awa
 await b.close()})()"""%(R,R)
 def gera(pags):
     linhas="".join(f'<div class="{"sp" if c=="parte" else ""}"><span>{html.escape(t)}</span><span>{"" if c=="parte" else pags.get(t,"000")}</span></div>' for c,t in tit)
-    (R/"_livro.html").write_text(f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Palavra contra Palavra</title><link rel="stylesheet" href="estilo.css"></head><body>
-<div class="rosto"><div class="t">Palavra<br><i>contra</i><br>Palavra</div><div class="s">A defesa nos crimes violentos quando a palavra da suposta vítima tem especial relevância</div></div>
+    (R/"_livro.html").write_text(f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>O Limite da Palavra</title><link rel="stylesheet" href="estilo.css"></head><body>
+<div class="rosto"><div class="t">O Limite<br>da Palavra</div><div class="s">A defesa diante da especial relevância</div></div>
 <div class="cred"><p>{AVISO}</p><p>Versão preliminar para revisão do autor.</p></div>
 <div class="sum"><h1>Sumário</h1>{linhas}</div>{corpo}</body></html>''',encoding="utf8")
     subprocess.run(["node","-e",JS],check=True)
@@ -28,12 +28,12 @@ def gera(pags):
 a=gera({}); b=gera(a); assert a==b
 w=PdfWriter(clone_from=str(R/"_livro.pdf"))
 w.insert_page(PdfReader(R/"_capa.pdf").pages[0],0)
-w.add_metadata({"/Title":"Palavra contra Palavra"}); w.write(R/"Palavra-contra-Palavra.pdf")
+w.add_metadata({"/Title":"O Limite da Palavra"}); w.write(R/"O-Limite-da-Palavra.pdf")
 subprocess.run(["pdftoppm","-r","220","-png","-singlefile",str(R/"_capa.pdf"),str(R/"capa")],check=True)
 # DOCX: capa + miolo editável
 dx=re.sub(r"(?m)^(# .*?) \{\.\w+\}$",r"\1",md)
 dx=re.sub(r"(?m)^::: (\w+)$",lambda m:'::: {custom-style="'+m[1].capitalize()+'"}',dx)
 tmp.write_text(f"![](capa.png){{width=13cm}}\n\n{AVISO}\n\n"+dx,encoding="utf8")
-subprocess.run(["pandoc","-f",FM,"-M","lang=pt-BR","--resource-path",str(R),str(tmp),"-o",str(R/"Palavra-contra-Palavra.docx")],check=True)
+subprocess.run(["pandoc","-f",FM,"-M","lang=pt-BR","--resource-path",str(R),str(tmp),"-o",str(R/"O-Limite-da-Palavra.docx")],check=True)
 for f in R.glob("_*"): f.unlink()
-print("páginas:",len(PdfReader(R/"Palavra-contra-Palavra.pdf").pages),"palavras:",len(md.split()))
+print("páginas:",len(PdfReader(R/"O-Limite-da-Palavra.pdf").pages),"palavras:",len(md.split()))
