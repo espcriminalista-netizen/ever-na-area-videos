@@ -1,0 +1,172 @@
+# PARTE | título | introdução ;  B|livro da Bíblia Livre ;  X|slug|título|nota
+PARTE|1. A criação e os patriarcas|Do princípio do mundo até a família de Jacó no Egito.
+B|Gênesis
+X|1-adam-and-eve|1 Adão e Eva
+X|2-adam-and-eve|2 Adão e Eva
+X|apocrypha-revelation-of-moses|Apocalipse de Moisés
+X|1-enoch|1 Enoque
+X|2-enoch|2 Enoque
+X|book-of-jubilees|Jubileus
+X|book-of-jasher|Livro de Jasar
+X|apocalypse-of-abraham|Apocalipse de Abraão
+X|testament-of-abraham|Testamento de Abraão
+B|Jó
+X|testament-of-job|Testamento de Jó
+X|joseph-and-asenath|José e Asenate
+X|testament-of-reuben|Testamento de Rúben
+X|testament-of-simeon|Testamento de Simeão
+X|testament-of-levi|Testamento de Levi
+X|testament-of-judah|Testamento de Judá
+X|testament-of-issachar|Testamento de Issacar
+X|testament-of-zebulun|Testamento de Zebulom
+X|testament-of-dan|Testamento de Dã
+X|testament-of-naphtali|Testamento de Naftali
+X|testament-of-gad|Testamento de Gade
+X|testament-of-asher|Testamento de Aser
+X|testament-of-joseph|Testamento de José
+X|testament-of-benjamin|Testamento de Benjamim
+PARTE|2. O êxodo e a lei|A saída do Egito, a aliança no Sinai e a caminhada pelo deserto.
+B|Êxodo
+B|Levítico
+B|Números
+B|Deuteronômio
+X|assumption-of-moses|Testamento de Moisés
+PARTE|3. A conquista e os juízes|A entrada em Canaã e a vida antes dos reis.
+B|Josué
+B|Juízes
+B|Rute
+PARTE|4. O reino unido|Samuel, Saul, Davi e Salomão, com a poesia e a sabedoria ligadas a eles.
+B|1 Samuel
+B|2 Samuel
+B|1 Crônicas
+B|Salmos
+X|five-psalms-of-david|Cinco Salmos de Davi|Salmos preservados em siríaco; o primeiro é o Salmo 151. O segundo e o terceiro falam de Ezequias e de Ciro, mas ficam aqui para manter a coleção unida.
+B|Provérbios
+B|Eclesiastes
+B|Cânticos
+X|wisdom-of-solomon|Sabedoria de Salomão
+X|testament-of-solomon|Testamento de Salomão
+PARTE|5. Os reinos divididos e os profetas|De Roboão à queda de Jerusalém, com os profetas da época.
+B|1 Reis
+B|2 Reis
+B|2 Crônicas
+B|Jonas
+B|Amós
+B|Oseias
+B|Isaías
+X|ascension-of-isaiah|Ascensão de Isaías
+B|Miqueias
+X|book-of-tobit|Tobias
+X|wisdom-of-ahikar|Sabedoria de Aicar
+X|prayer-of-manasseh|Oração de Manassés|Oração de arrependimento atribuída a Manassés, rei de Judá, durante a sua prisão (ver 2 Crônicas 33).
+B|Naum
+B|Sofonias
+B|Habacuque
+B|Jeremias
+PARTE|6. O exílio em Babilônia|A destruição de Jerusalém e a fé do povo longe da sua terra.
+B|Lamentações
+B|Obadias
+X|1-baruch|Baruque|Atribuído ao secretário de Jeremias: confissão dos exilados, elogio da sabedoria e consolo a Jerusalém. A Carta de Jeremias, que algumas Bíblias trazem como capítulo 6, não está neste texto.
+X|2-baruch|2 Baruque
+X|3-baruch|3 Baruque
+X|4-baruch|4 Baruque
+B|Ezequiel
+X|book-of-judith|Judite
+B|Daniel
+X|susanna|Susana|Acréscimo grego a Daniel (capítulo 13 nas Bíblias católicas). Daniel, ainda jovem, salva uma inocente condenada por falso testemunho.
+X|azar|Oração de Azarias e Cântico dos Três Jovens|Acréscimo grego a Daniel 3: a oração dentro da fornalha ardente.
+X|bel-and-the-dragon|Bel e o Dragão|Acréscimo grego a Daniel (capítulo 14 nas Bíblias católicas), contra o culto aos ídolos.
+PARTE|7. O retorno e a reconstrução|O fim do exílio, o novo templo e os últimos profetas.
+B|Esdras
+X|1-esdras|1 Esdras
+B|Ageu
+B|Zacarias
+B|Ester
+X|greek-esther|Acréscimos a Ester
+B|Neemias
+B|Malaquias
+B|Joel
+X|2-esdras|2 Esdras
+X|apocrypha-revelation-of-esdras|Apocalipse de Esdras
+PARTE|8. Entre os dois Testamentos|O domínio grego, a revolta dos macabeus e a chegada de Roma.
+X|book-of-sirach|Eclesiástico (Sirácida)
+X|1-maccabees|1 Macabeus
+X|2-maccabees|2 Macabeus
+X|psalms-of-solomon|Salmos de Salomão
+PARTE|9. A vida de Jesus|Maria e José, a infância, o ministério, a cruz e a ressurreição.
+X|apocrypha-the-gospel-of-the-nativity-of-mary|Evangelho da Natividade de Maria
+X|apocrypha-the-protevangelium-of-james|Protoevangelho de Tiago
+X|apocrypha-gospel-of-pseudo-matthew|Evangelho do Pseudo-Mateus
+B|Mateus
+B|Marcos
+B|Lucas
+B|João
+X|apocrypha-gospel-of-thomas|Evangelho da Infância segundo Tomé (1ª versão grega)
+X|apocrypha-gospel-of-thomas-2-greek|Evangelho da Infância segundo Tomé (2ª versão grega)
+X|apocrypha-gospel-of-thomas-latin|Evangelho da Infância segundo Tomé (latim)
+X|apocrypha-arabic-gospel-of-the-infancy-of-the-savi|Evangelho Árabe da Infância
+X|apocrypha-the-narrative-of-joseph|Narrativa de José de Arimateia
+X|apocrypha-acts-of-pilate-1-greek|Atos de Pilatos (1ª versão grega)
+X|apocrypha-acts-of-pilate-2-greek|Atos de Pilatos (2ª versão grega)
+X|apocrypha-acts-of-pilate-latin|Atos de Pilatos (latim)
+X|apocrypha-descent-of-christ-into-hell-greek|Descida de Cristo ao Inferno (grego)
+X|apocrypha-christs-descent-into-hell|Descida de Cristo ao Inferno (1ª versão latina)
+X|apocrypha-christs-descent-into-hell-latin|Descida de Cristo ao Inferno (2ª versão latina)
+X|apocrypha-letter-of-pontius-pilate|Carta de Pôncio Pilatos
+X|apocrypha-the-report-of-pilate-concerning-our-lord|Relatório de Pilatos (1)
+X|apocrypha-the-report-of-pilate-procurator-of-judae|Relatório de Pilatos (2)
+X|apocrypha-the-giving-up-of-pontius-pilate|Julgamento de Pilatos
+X|apocrypha-the-death-of-pilate-who-condemned-jesus|Morte de Pilatos
+X|apocrypha-the-avenging-of-the-saviour|Vingança do Salvador
+PARTE|10. Os apóstolos e as cartas|A igreja nascente, as cartas na ordem provável de escrita e as tradições sobre cada apóstolo.
+B|Atos
+B|Tiago
+B|Gálatas
+B|1 Tessalonicenses
+B|2 Tessalonicenses
+B|1 Coríntios
+B|2 Coríntios
+B|Romanos
+B|Efésios
+B|Colossenses
+B|Filemom
+B|Filipenses
+B|1 Timóteo
+B|Tito
+B|1 Pedro
+B|2 Timóteo
+B|2 Pedro
+B|Hebreus
+B|Judas
+B|1 João
+B|2 João
+B|3 João
+B|Apocalipse
+X|apocrypha-the-book-of-john-concerning-the-falling-|Livro de João sobre a Dormição de Maria
+X|apocrypha-the-passing-of-mary-1-latin|Trânsito de Maria (1ª versão latina)
+X|apocrypha-the-passing-of-mary-2-latin|Trânsito de Maria (2ª versão latina)
+X|apocrypha-acts-of-the-holy-apostles-peter-and-paul|Atos de Pedro e Paulo
+X|apocrypha-acts-of-paul-and-thecla|Atos de Paulo e Tecla
+X|apocrypha-acts-of-barnabus|Atos de Barnabé
+X|apocrypha-acts-of-philip|Atos de Filipe
+X|apocrypha-acts-and-martyrdom-of-the-holy-apostle-a|Atos e Martírio de André
+X|apocrypha-acts-of-andrew-and-matthias|Atos de André e Matias
+X|apocrypha-acts-of-peter-and-andrew|Atos de Pedro e André
+X|apocrypha-acts-and-martyrdom-of-st-matthew-the-apo|Atos e Martírio de Mateus
+X|apocrypha-various-acts-of-thomas|Atos de Tomé
+X|apocrypha-further-acts-of-thomas|Outros Atos de Tomé
+X|apocrypha-consummation-of-thomas-the-apostle|Consumação de Tomé
+X|apocrypha-martyrdom-of-the-holy-and-glorious-apost|Martírio de Bartolomeu
+X|apocrypha-acts-of-the-holy-apostle-thaddaeus|Atos de Tadeu
+X|apocrypha-acts-of-the-holy-apostle-and-evangelist-|Atos de João
+PARTE|11. A igreja dos primeiros séculos|Ensino, visões e testemunhos das gerações seguintes.
+X|teaching-of-the-twelve-apostles|Didaquê
+X|epistle-of-barnabas|Epístola de Barnabé
+X|1-hermas|1 Hermas
+X|2-hermas|2 Hermas
+X|3-hermas|3 Hermas
+X|odes-of-solomon|Odes de Salomão
+X|apocalypse-of-peter|Apocalipse de Pedro
+X|apocrypha-revelation-of-paul|Apocalipse de Paulo
+X|apocrypha-revelation-of-john-the-theologian|Apocalipse apócrifo de João
+X|apocrypha-the-story-of-perpetua|História de Perpétua
