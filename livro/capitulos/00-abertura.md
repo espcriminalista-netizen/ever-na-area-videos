@@ -73,8 +73,8 @@ O leitor notará que a capa diz "palavra da vítima". É de propósito. Essa é 
 | Prazo até a audiência | O que ler | O que fazer |
 |---|---|---|
 | 30 dias ou mais | O livro inteiro, na ordem | Linha da contaminação, matriz de versões, requerimentos de prova, roteiro completo |
-| 7 dias | Capítulos 4 a 16 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
-| 24 horas | Capítulos 9, 13 e 16, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
+| 7 dias | Capítulos 4 a 16, o 21, se o cliente só puder negar, e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
+| 24 horas | Capítulos 9, 13, 14 e 16, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
 
 # A primeira audiência {.pre}
 
