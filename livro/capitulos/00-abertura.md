@@ -2,7 +2,9 @@
 
 Há pessoas que acusam um inocente sem mentir. Lembram-se do que não aconteceu, ou põem o rosto errado naquilo que aconteceu. Alguém lhes fez uma pergunta, mostrou uma fotografia, sugeriu um nome. A sugestão entrou, criou raiz e passou a doer como lembrança.
 
-Este livro ensina a defesa a revelar essas falsas memórias nos crimes violentos, em que a palavra da suposta vítima tem especial relevância. E ensina a fazê-lo com respeito, porque quem acredita no que diz não é adversário nem mentiroso.
+Este livro instrui a defesa a desmascarar essas falsas memórias nos crimes violentos, em que a palavra da suposta vítima tem especial relevância. A estratégia é prática: rastrear por onde a informação entrou, conduzir investigação defensiva, ir ao local do fato, ouvir quem ninguém ouviu e, em audiência, interpelar com respeito, persuasão e combatividade.
+
+O respeito não é enfeite. Quem carrega uma falsa memória acredita que tudo aconteceu. Desmascara-se a memória, nunca a pessoa.
 
 Um limite, desde já: nem todo relato contestado é falsa memória, e a maior parte das lembranças merece crédito. O método serve para descobrir **quando** há contaminação demonstrável. Quando não há, ele manda procurar outra defesa.
 
@@ -27,8 +29,8 @@ Três avisos sobre o que vem a seguir.
 | Prazo até a audiência | O que ler | O que fazer |
 |---|---|---|
 | 30 dias ou mais | O livro inteiro, na ordem | Linha da contaminação, matriz de versões, requerimentos de prova, roteiro completo |
-| 7 dias | Capítulos 5 a 13 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
-| 24 horas | Capítulos 6, 10 e 12, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
+| 7 dias | Capítulos 4 a 15 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
+| 24 horas | Capítulos 8, 12 e 14, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
 
 # A primeira audiência {.pre}
 

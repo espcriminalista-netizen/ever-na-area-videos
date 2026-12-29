@@ -12,6 +12,8 @@
 - Defini a frase-mestra.
 - Comecei a matriz de versões e a linha da contaminação.
 - Localizei o marco zero.
+- Escrevi o plano de investigação defensiva.
+- Visitei o local, no mesmo horário do fato.
 - Avaliei assistente técnico e quesitos.
 :::
 
@@ -93,7 +95,7 @@ Preencha com as palavras exatas, entre aspas, e a folha ou o minuto. Escreva "na
 
 # Anexo D. Banco de perguntas {.cap}
 
-Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 6. O banco serve para lembrar temas, não para substituir o roteiro.
+Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 8. O banco serve para lembrar temas, não para substituir o roteiro.
 
 ## Percepção
 
@@ -169,7 +171,55 @@ Solicito que o arquivo original seja mantido, sem edição, até requisição ju
 *[Local, data, assinatura, OAB]*
 :::
 
-## 2. Requisição judicial de registros
+## 2. Termo de instauração da investigação defensiva
+
+::: modelo
+**Investigação defensiva nº** *[X]*
+
+*[Advogado, OAB]*, constituído por *[nome]*, conforme procuração e autorização anexas, instaura investigação defensiva, com fundamento no Provimento 188/2018 do Conselho Federal da OAB, relativa a *[inquérito ou processo]*.
+
+**Objeto:** apurar *[pontos]*. **Hipóteses:** *[lista]*.
+
+**Diligências iniciais:** *[lista, com responsável e prazo]*.
+
+**Equipe:** *[nomes, funções, termos de confidencialidade]*.
+
+Todos os envolvidos ficam cientes do sigilo e da proibição de contato com *[nome da suposta vítima]*.
+
+*[Local, data, assinatura]*
+:::
+
+## 3. Relatório de diligência *in loco*
+
+::: modelo
+**Relatório de diligência defensiva nº** *[X]*
+
+**Local, data e horário:** *[preencher]*. **Autorização de acesso:** *[nome, documento anexo]*.
+
+**Participantes:** *[nomes e funções]*. **Equipamentos:** *[trena, câmera, modelo]*.
+
+**Finalidade:** verificar *[visibilidade, iluminação, som, distância, tempo]* em relação ao trecho de fls. *[X]*.
+
+**Resultados:** ponto A, *[medida ou observação]*, foto 1; ponto B, *[medida ou observação]*, foto 2.
+
+**Alterações do local desde o fato:** *[descrição e fonte]*.
+
+**Arquivos originais:** *[nome, código hash, responsável pela guarda]*.
+
+*[Assinaturas]*
+:::
+
+## 4. Termo de entrevista voluntária
+
+::: modelo
+Em *[data, hora e local]*, *[nome]* foi entrevistado(a) por *[advogado, OAB]*, defensor de *[nome]*, na presença de *[acompanhante]*. Foi informado(a) de que a conversa é voluntária, de que pode encerrá-la a qualquer momento e de que será gravada, com o que concordou.
+
+O relato foi prestado livremente e consta da gravação integral, arquivo *[nome]*, código *hash* *[X]*. Nenhuma vantagem foi oferecida ou prometida.
+
+*[Assinaturas]*
+:::
+
+## 5. Requisição judicial de registros
 
 ::: modelo
 Excelentíssimo Senhor Doutor Juiz de Direito da *[vara]*.
@@ -181,13 +231,13 @@ A diligência é **pertinente**, pois a denúncia situa o fato em *[hora e local
 Nestes termos, pede deferimento.
 :::
 
-## 3. Oposição ao reconhecimento irregular
+## 6. Oposição ao reconhecimento irregular
 
 ::: modelo
 A defesa se opõe à realização, em audiência, de reconhecimento sem observância do art. 226 do Código de Processo Penal: não houve descrição prévia, e o acusado será apresentado isoladamente. Subsidiariamente, requer que constem em ata as condições do ato, para posterior arguição de nulidade e exame de seu valor probatório.
 :::
 
-## 4. Perguntas complementares no depoimento especial
+## 7. Perguntas complementares no depoimento especial
 
 ::: modelo
 A defesa, nos termos do art. 12, IV, da Lei 13.431/2017, apresenta o seguinte bloco de perguntas complementares, com a respectiva finalidade, sem oposição a que o profissional as adapte (art. 12, V):
@@ -198,7 +248,7 @@ A defesa, nos termos do art. 12, IV, da Lei 13.431/2017, apresenta o seguinte bl
 Requer que eventual indeferimento seja fundamentado e consignado em ata, individualizando-se cada pergunta.
 :::
 
-## 5. Preliminar de cerceamento
+## 8. Preliminar de cerceamento
 
 ::: modelo
 **Preliminar. Cerceamento de defesa.** Em audiência, aos *[minuto]*, foi indeferida a pergunta *"[teor]"*. A defesa protestou, conforme ata.
@@ -208,7 +258,7 @@ A pergunta tratava do fato narrado na denúncia, apoiava-se no documento de fls.
 Requer o reconhecimento da nulidade, com a renovação do ato limitada ao ponto indeferido, ou, sucessivamente, que a lacuna não seja valorada contra o acusado.
 :::
 
-## 6. Orientação ao cliente
+## 9. Orientação ao cliente
 
 ::: modelo
 Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *[nome]*; cumprir integralmente as medidas em vigor; não apagar mensagens, arquivos ou registros; e não publicar sobre o caso. Fui informado de que perguntas sobre a vida pessoal da declarante não serão feitas pela defesa e das razões jurídicas dessa decisão.
@@ -221,8 +271,13 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ## Legislação
 
 - Constituição da República, art. 5º, LV, LVI e LVII.
-- Código de Processo Penal: arts. 155, 156, 158 a 159, 158-A a 158-F, 201, 203, 207, 209, 210, 212, 217, 226, 382, 384, 386, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
-- Código Penal: arts. 14, 15, 25, 121-A, 147, 157, 158, 213, 217-A, 225, 234-B, 344 e 345.
+- Código de Processo Penal: arts. 7º, 155, 156, 157, 158 a 159, 158-A a 158-F, 201, 203, 207, 209, 210, 212, 217, 226, 382, 384, 386, 396-A, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
+- Código Penal: arts. 14, 15, 25, 121-A, 147, 147-A, 150, 154-A, 157, 158, 213, 217-A, 225, 234-B, 307, 343, 344, 345 e 347.
+- Código de Processo Civil, art. 384.
+- Lei 9.296/1996, interceptações.
+- Lei 12.527/2011, acesso à informação.
+- Lei 13.709/2018, proteção de dados.
+- Lei 13.432/2017, detetive particular.
 - Lei 8.906/1994, Estatuto da Advocacia.
 - Lei 11.340/2006, Lei Maria da Penha.
 - Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
@@ -233,7 +288,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 
 ## Jurisprudência
 
-- STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Súmula 279; Súmula Vinculante 14.
+- STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Tema 237; Súmula 279; Súmula Vinculante 14.
 - STJ: HC 598.886/SC; Tema 1.258; Súmulas 7, 542, 588, 589 e 593.
 
 ## Psicologia do testemunho e protocolos
@@ -243,12 +298,9 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - BREWIN, Chris R.; ANDREWS, Bernice. *Creating memories for false autobiographical events in childhood: a systematic review*. 2017.
 - CECI, Stephen J.; BRUCK, Maggie. *Jeopardy in the courtroom: a scientific analysis of children's testimony*. 1995.
 - GABBERT, Fiona; MEMON, Amina; ALLAN, Kevin. *Memory conformity: can eyewitnesses influence each other's memories for an event?* 2003.
-- GARRY, Maryanne et al. *Imagination inflation: imagining a childhood event inflates confidence that it occurred*. 1996.
 - JOHNSON, Marcia K.; HASHTROUDI, Shahin; LINDSAY, D. Stephen. *Source monitoring*. 1993.
 - LOFTUS, Elizabeth F.; PICKRELL, Jacqueline E. *The formation of false memories*. 1995.
-- McNALLY, Richard J. et al. *Psychophysiological responding during script-driven imagery in people reporting abduction by space aliens*. 2004.
 - ROEDIGER, Henry L.; McDERMOTT, Kathleen B. *Creating false memories: remembering words not presented in lists*. 1995.
-- WADE, Kimberley A. et al. *A picture is worth a thousand lies: using false photographs to create false childhood memories*. 2002.
 - LOFTUS, Elizabeth F.; PALMER, John C. *Reconstruction of automobile destruction: an example of the interaction between language and memory*. 1974.
 - STEIN, Lilian Milnitsky (org.). *Falsas memórias: fundamentos científicos e suas aplicações clínicas e jurídicas*. 2010.
 - STEIN, Lilian Milnitsky (coord.). *Avanços científicos em Psicologia do Testemunho aplicados ao Reconhecimento Pessoal e aos Depoimentos Forenses*. Série Pensando o Direito, Ministério da Justiça, 2015.
@@ -259,9 +311,10 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ::: conferir
 **Antes de publicar**
 
-1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 6 pela redação oficial das teses.
-2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 16.
-3. Capítulo 18: localizar o julgado do STJ sobre oitiva para retratação.
-4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 5 e 18.
-5. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
+1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 8 pela redação oficial das teses.
+2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 18.
+3. Capítulo 20: localizar o julgado do STJ sobre oitiva para retratação.
+4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4 e 20.
+5. Provimento 188/2018 da OAB: conferir o texto antes de aplicar os Capítulos 5 a 7.
+6. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
 :::
