@@ -33,6 +33,7 @@ def inocente():
 <path d="M5.700 -34.300L9.200 -27" stroke="{cam}" stroke-width="3" fill="none"/><path d="M-5.700 -34.300L-8.600 -27.500L-6 -28.700" stroke="#cfc3ae" stroke-width="3.500" fill="none"/><path d="M-5.700 -34.300L-8.600 -27.500L-5.400 -29" stroke="{cam}" stroke-width="2.900" fill="none"/><path d="M-5 -29.200L-1.400 -30.900" stroke="{pe}" stroke-width="2.100" fill="none"/><path d="M-1.800 -30.800L1 -32" stroke="{pe}" stroke-width="1.900"/>
 <ellipse cy="-43" rx="3.300" ry="4.100" fill="{pe}"/><path d="M-3.500 -42.500C-4.300 -49.200 4.300 -49.200 3.500 -42.500C3 -44.600 2 -45.300 0 -45.300C-2 -45.300 -3 -44.600 -3.500 -42.500Z" fill="{ca}"/>
 <circle cx="-1.350" cy="-42.700" r=".38" fill="#2b1d18"/><circle cx="1.350" cy="-42.700" r=".38" fill="#2b1d18"/><path d="M-2.200 -43.700L-.8 -44.200M2.200 -43.700L.8 -44.200M-.9 -40.500Q0 -41 .9 -40.500" stroke="{ca}" stroke-width=".35" fill="none"/></g>'''
+S1,S2='Como defender o inocente quando a','palavra da vítima é a principal prova'
 MX,HX,FL,WY=40,110.5,184,173
 CH='M2.500 -41C5.500 -41.500 7.600 -43.300 7.600 -48C10.600 -42.500 9 -38 5 -35.800Z'
 def gg(x,y): return MX-x*1.1,FL+y*1.1
@@ -60,3 +61,5 @@ m=Image.new('RGB',(2*1000+150,1500+170),'#dcdcdc'); d=ImageDraw.Draw(m); ft=Imag
 for i,k in enumerate(('E1','E2')):
     X=50+i*1050; m.paste(Image.open(D/f'capa-{k}.png').convert('RGB').resize((1000,1500)),(X,50)); d.text((X+500,1610),k,fill='#222',font=ft,anchor='mm')
 m.save(D/'comparacao-dedo.png')
+# capa aprovada: E2
+(D.parent/'capa.html').write_text((D/'capa-E2.html').read_text(encoding='utf8').replace('../fontes/','fontes/'),encoding='utf8')
