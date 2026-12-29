@@ -1,3 +1,45 @@
+# Os fios {.pre}
+
+::: cena
+Mévia tem onze anos e chegou calada da aula de violão.
+
+Tinha arrebentado uma corda. O professor, Tício, dissera que não era nada e trocara a corda na hora. Mas ela passara vergonha diante da menina que esperava a vez, e por isso não quis jantar.
+
+— O que aconteceu? — perguntou a avó.
+
+— Nada.
+
+— Foi o professor?
+
+Mévia pensou na corda. De certo modo, tinha sido na aula dele.
+
+— Foi.
+
+A avó sentou-se. Na véspera, a televisão mostrara um caso horrível.
+
+— Ele mexeu com você?
+
+Tício mexia, sim. Mexia no pulso dela, para acertar a posição da mão no braço do violão. Fazia isso com todos.
+
+— Mexeu no meu braço.
+
+Naquela noite, a avó telefonou para o pai. O pai perguntou de novo. No dia seguinte, a coordenadora da escola perguntou de novo. Depois, uma vizinha que entendia dessas coisas. Cada pergunta trazia uma palavra que a anterior não tinha. Mévia, que gostava de acertar as respostas, foi aprendendo quais deixavam os adultos em silêncio e quais os faziam abraçá-la.
+
+Três semanas depois, diante de uma delegada, ela levantou o braço e apontou.
+
+Não estava mentindo. Àquela altura, já se lembrava.
+:::
+
+Ninguém ali quis fazer mal a Tício. Ninguém ali quis fazer mal a Mévia. E, no entanto, havia fios, e alguém os puxava.
+
+Às vezes a mão que puxa sabe o que faz. Quase sempre não sabe: tem medo, tem amor, tem pressa. Para quem está na ponta do dedo, o resultado é o mesmo. Para quem está presa aos fios, também: Mévia passou a carregar uma dor que não era dela.
+
+É essa cena que está na capa. A menina não é o monstro. O monstro é a sombra que fizeram dela.
+
+O advogado que olhar só para o dedo vai atacar a criança. Este livro ensina a olhar para cima, seguir o fio e encontrar a mão.
+
+Mévia e Tício voltam no Capítulo 20.
+
 # Antes de começar {.pre}
 
 Há pessoas que acusam um inocente sem mentir. Lembram-se do que não aconteceu, ou põem o rosto errado naquilo que aconteceu. Alguém lhes fez uma pergunta, mostrou uma fotografia, sugeriu um nome. A sugestão entrou, criou raiz e passou a doer como lembrança.
@@ -18,11 +60,13 @@ O tratamento será "o senhor", porque é assim que a sala de audiências costuma
 
 Três avisos sobre o que vem a seguir.
 
-**As histórias são fictícias.** Lívia, Caio, Álvaro, Clara, Nádia, Sônia, Otávio, Rafael e todos os demais personagens foram inventados para ensinar. Nenhum deles representa pessoa ou processo real.
+**As histórias são fictícias, e os nomes avisam.** Tício, Mévio, Semprônio, Caio, Estico e Pânfilo povoam os exemplos dos juristas romanos há quase dois mil anos, e ainda hoje brigam, compram e devem nos manuais e nas provas de Direito. Aulo e Numério vêm das fórmulas do processo romano, em que *Aulo Agério* era o nome dado a quem demandava e *Numério Negídio*, a quem negava. As mulheres seguem a mesma tradição romana: Mévia, Semprônia, Cornélia, Névia, Pompônia, Fúlvia, Licínia, Lélia e Aurélia. Nenhum deles representa pessoa ou processo real.
 
 **O direito não é fictício.** Leis, súmulas e julgados citados existem fora destas páginas. Onde a redação oficial precisa ser confirmada antes de ir para uma petição, o texto avisa. Lei muda e jurisprudência também: confira sempre a versão vigente na data do seu ato.
 
 **A expressão "suposta vítima" é técnica.** Antes da condenação definitiva, saber se houve crime, e quem o praticou, é exatamente o que se discute. A expressão não significa "mentirosa". Quando a lei ou um julgado disser "vítima" ou "ofendido", o livro respeitará o termo. Na audiência, o conselho é outro: chame a pessoa pelo nome, com respeito.
+
+O leitor notará que a capa diz "palavra da vítima". É de propósito. Essa é a expressão dos acórdãos e das sentenças, a que o senhor encontrará nos autos: *a palavra da vítima tem especial relevância*. A capa mostra como o processo costuma falar. O miolo mostra como a defesa deve pensar.
 
 ## Se o tempo é curto
 
@@ -37,17 +81,17 @@ Três avisos sobre o que vem a seguir.
 ::: cena
 **14h10**
 
-O Dr. Álvaro pousou a pasta verde sobre a mesa e não a abriu. Não precisava. Tinha ensaiado.
+O Dr. Aulo pousou a pasta verde sobre a mesa e não a abriu. Não precisava. Tinha ensaiado.
 
-Do outro lado da tela, Lívia bebeu água. A promotora anotava alguma coisa na margem da denúncia. O juiz conferiu o relógio da parede, que marcava dez minutos a menos, e autorizou o início.
+Do outro lado da tela, Semprônia bebeu água. A promotora anotava alguma coisa na margem da denúncia. O juiz conferiu o relógio da parede, que marcava dez minutos a menos, e autorizou o início.
 
-Lívia contou o que lembrava. A festa no apartamento de Renata. A música. O cansaço. O quarto escuro, onde se deitara por alguns minutos. O peso de alguém. A porta que bateu depois. Contou devagar e, quando terminou, ninguém falou por alguns segundos.
+Semprônia contou o que lembrava. A festa no apartamento de Fúlvia. A música. O cansaço. O quarto escuro, onde se deitara por alguns minutos. O peso de alguém. A porta que bateu depois. Contou devagar e, quando terminou, ninguém falou por alguns segundos.
 
 A acusação dizia que o homem era Caio, a quem ela conhecera naquela noite.
 
 — A defesa tem perguntas?
 
-Álvaro sorriu de leve.
+Aulo sorriu de leve.
 
 — A senhora foi à festa por vontade própria?
 
@@ -59,7 +103,7 @@ A acusação dizia que o homem era Caio, a quem ela conhecera naquela noite.
 
 — E costuma sair assim, sozinha, à noite?
 
-A promotora parou de escrever. O juiz não disse nada. Lívia olhou para baixo.
+A promotora parou de escrever. O juiz não disse nada. Semprônia olhou para baixo.
 
 — Tinha bebido?
 
@@ -71,7 +115,7 @@ Silêncio.
 
 — Sem mais perguntas, Excelência.
 
-Álvaro achou que tinha vencido.
+Aulo achou que tinha vencido.
 
 E venceu. Oito meses depois veio a absolvição. No corredor do fórum, Caio chorou no ombro dele.
 
@@ -82,15 +126,15 @@ Na pasta que ninguém abriu havia duas mensagens de celular.
 
 A primeira, das 0h41, fora enviada por Caio à dona da casa: *"Já em casa. Obrigado pela festa."*
 
-A segunda, das 0h58, fora enviada por Lívia a uma amiga: *"Ainda na sala com o pessoal. Vou ficar mais um pouco."*
+A segunda, das 0h58, fora enviada por Semprônia a uma amiga: *"Ainda na sala com o pessoal. Vou ficar mais um pouco."*
 
 A denúncia situava o crime entre uma hora e uma e meia da madrugada.
 
-Pense no que isso significa. Se as mensagens fossem autênticas e exatas, Lívia podia estar dizendo a verdade sobre tudo o que sofreu, e Caio podia ser inocente. As duas coisas ao mesmo tempo. Ninguém precisava ser humilhado para que essa dúvida entrasse no processo.
+Pense no que isso significa. Se as mensagens fossem autênticas e exatas, Semprônia podia estar dizendo a verdade sobre tudo o que sofreu, e Caio podia ser inocente. As duas coisas ao mesmo tempo. Ninguém precisava ser humilhado para que essa dúvida entrasse no processo.
 
-Álvaro tinha a pergunta que podia absolver. Preferiu a que podia ferir.
+Aulo tinha a pergunta que podia absolver. Preferiu a que podia ferir.
 
-O preço foi pago por todos. Caio perdeu uma absolvição e voltou a ser réu. Lívia teve de contar tudo outra vez. E, se o homem do quarto era outro, ele ganhou mais alguns anos de sossego.
+O preço foi pago por todos. Caio perdeu uma absolvição e voltou a ser réu. Semprônia teve de contar tudo outra vez. E, se o homem do quarto era outro, ele ganhou mais alguns anos de sossego.
 
 ::: interrogatorio
 Agora é a sua vez. Responda apenas sim ou não.

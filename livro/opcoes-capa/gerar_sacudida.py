@@ -64,7 +64,7 @@ corpo=f'''<defs><radialGradient id="p" gradientUnits="userSpaceOnUse" cx="{HX-8}
 <radialGradient id="q" gradientUnits="userSpaceOnUse" cx="{HX}" cy="{FL}" r="60" gradientTransform="translate(0 {FL*.75}) scale(1 .25)"><stop stop-color="#d98a4c"/><stop offset="1" stop-color="#2a0c10"/></radialGradient></defs>
 <rect x="-1" y="-1" width="145" height="{WY+1}" fill="url(#p)"/><rect x="-1" y="{WY}" width="145" height="50" fill="#2a0c10"/><rect x="-1" y="{WY}" width="145" height="26" fill="url(#q)"/>
 {sombra}<ellipse cx="{MX+2}" cy="{FL+5}" rx="21" ry="2" fill="#0d0304" opacity=".8"/><ellipse cx="{HX}" cy="{FL+.3}" rx="12" ry="1.700" fill="#160506" opacity=".55"/>
-<g transform="translate({HX} {FL}) scale(1.62)">{HOMEM}</g><g stroke="#fff3d8" stroke-width=".55" fill="none">{fios}</g>{mao}{mov}<g transform="translate({MX} {GY}) rotate({INC}) scale(-1.1 1.1)">{M}</g>'''+bloco('#fff0d6',y=22)+tx(11.6,203.5,6.4,AU,'#ffe9c4')
+<g transform="translate({HX} {FL}) scale(1.62)">{HOMEM}</g><g stroke="#fff3d8" stroke-width=".55" fill="none">{fios}</g>{mao}{mov}<g transform="translate({MX} {GY}) rotate({INC}) scale(-1.1 1.1)">{M}</g>'''+bloco('#fff0d6',y=22)+tx(11.6,197.5,6.4,AU,'#ffe9c4')+tx(11.6,203,4.1,'Advogado · Especialista em Direito Penal e Processual Penal','#f0cf9f')
 H=f'''<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><style>
 @font-face{{font-family:G;src:url(../fontes/eb-garamond-latin-500-normal.woff2);font-weight:500}}
 @page{{size:140mm 210mm;margin:0}}*{{margin:0}}html{{background:#3a1014}}body{{width:141mm;height:210mm;overflow:hidden;-webkit-print-color-adjust:exact}}

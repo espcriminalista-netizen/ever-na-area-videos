@@ -271,7 +271,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ## Legislação
 
 - Constituição da República, art. 5º, LV, LVI e LVII.
-- Código de Processo Penal: arts. 7º, 155, 156, 157, 158 a 159, 158-A a 158-F, 201, 203, 207, 209, 210, 212, 217, 226, 382, 384, 386, 396-A, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
+- Código de Processo Penal: arts. 7º, 155, 156, 157, 158 a 159, 158-A a 158-F, 201, 203, 206, 207, 208, 209, 210, 212, 217, 226, 382, 384, 386, 396-A, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
 - Código Penal: arts. 14, 15, 25, 121-A, 147, 147-A, 150, 154-A, 157, 158, 213, 217-A, 225, 234-B, 307, 343, 344, 345 e 347.
 - Código de Processo Civil, art. 384.
 - Lei 9.296/1996, interceptações.
@@ -280,6 +280,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - Lei 13.432/2017, detetive particular.
 - Lei 8.906/1994, Estatuto da Advocacia.
 - Lei 11.340/2006, Lei Maria da Penha.
+- Lei 12.318/2010, alienação parental, alterada pela Lei 14.340/2022.
 - Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
 - Lei 14.245/2021, que incluiu os arts. 400-A e 474-A no CPP.
 - Lei 14.994/2024.
@@ -295,10 +296,12 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 
 - BARTLETT, Frederic C. *Remembering: a study in experimental and social psychology*. 1932.
 - BERNSTEIN, Daniel M.; LOFTUS, Elizabeth F. *How to tell if a particular memory is true or false*. 2009.
+- BRAINERD, Charles J.; REYNA, Valerie F.; CECI, Stephen J. *Developmental reversals in false memory: a review of data and theory*. 2008.
 - BREWIN, Chris R.; ANDREWS, Bernice. *Creating memories for false autobiographical events in childhood: a systematic review*. 2017.
 - CECI, Stephen J.; BRUCK, Maggie. *Jeopardy in the courtroom: a scientific analysis of children's testimony*. 1995.
 - GABBERT, Fiona; MEMON, Amina; ALLAN, Kevin. *Memory conformity: can eyewitnesses influence each other's memories for an event?* 2003.
 - JOHNSON, Marcia K.; HASHTROUDI, Shahin; LINDSAY, D. Stephen. *Source monitoring*. 1993.
+- LEICHTMAN, Michelle D.; CECI, Stephen J. *The effects of stereotypes and suggestions on preschoolers' reports*. 1995.
 - LOFTUS, Elizabeth F.; PICKRELL, Jacqueline E. *The formation of false memories*. 1995.
 - ROEDIGER, Henry L.; McDERMOTT, Kathleen B. *Creating false memories: remembering words not presented in lists*. 1995.
 - LOFTUS, Elizabeth F.; PALMER, John C. *Reconstruction of automobile destruction: an example of the interaction between language and memory*. 1974.
@@ -313,7 +316,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 
 1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 8 pela redação oficial das teses.
 2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 18.
-3. Capítulo 20: localizar o julgado do STJ sobre oitiva para retratação.
+3. Capítulo 20: localizar o julgado do STJ sobre oitiva para retratação; conferir a Lei 12.318/2010, com a redação da Lei 14.340/2022, e os fatos do caso Escola Base.
 4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4 e 20.
 5. Provimento 188/2018 da OAB: conferir o texto antes de aplicar os Capítulos 5 a 7.
 6. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
