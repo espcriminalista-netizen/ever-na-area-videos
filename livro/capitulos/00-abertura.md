@@ -30,7 +30,7 @@ Três avisos sobre o que vem a seguir.
 |---|---|---|
 | 30 dias ou mais | O livro inteiro, na ordem | Linha da contaminação, matriz de versões, requerimentos de prova, roteiro completo |
 | 7 dias | Capítulos 4 a 15 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
-| 24 horas | Capítulos 8, 12 e 14, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
+| 24 horas | Capítulos 8, 12 e 15, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
 
 # A primeira audiência {.pre}
 

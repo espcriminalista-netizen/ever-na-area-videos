@@ -34,4 +34,4 @@ td:empty{height:6mm}
 .rosto .t{font:400 36pt/1.02 G;color:#762417}.rosto .s{hyphens:none;font-size:14pt;line-height:1.35;margin-top:9mm}
 .cred{page:limpa;break-after:page;padding-top:105mm;font-size:9.8pt}
 .sum{page:limpa}.sum h1{margin-top:0;margin-bottom:4mm}
-.sum div{display:flex;justify-content:space-between;gap:8mm;margin:.12em 0;line-height:1.2;font-size:10.8pt}.sum .sp{font:700 10.5pt A;color:#762417;margin-top:.6em}
+.sum div{display:flex;justify-content:space-between;gap:8mm;margin:.12em 0;line-height:1.2;font-size:10.8pt}.sum .sp{break-after:avoid;font:700 10.5pt A;color:#762417;margin-top:.6em}
