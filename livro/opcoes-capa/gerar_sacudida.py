@@ -9,7 +9,11 @@ def r(a,b,n=1):
     assert M.count(a)==n,(a,M.count(a)); M=M.replace(a,b)
 SOBE='M4.300 -41.500C7.400 -42.300 9.700 -46 8.800 -55.500C11.200 -53.500 12 -52 12.500 -50.300C13.800 -44.500 11.800 -38.300 6.300 -36.600Z'
 r(CHIQ,SOBE,2)
-r('M-1 -32.800h2','M-.7 -32.700a.7 .9 0 1 0 1.400 0a.7 .9 0 1 0 -1.400 0')
+# rosto de susto: olhos arregalados, sobrancelhas aflitas, boca aberta
+r('<path d="M-3.300 -35.600q.9 .8 1.800 0M1.500 -35.600q.9 .8 1.800 0M-1 -32.800h2" fill="none" stroke="#3b2117" stroke-width=".45"/>',
+ '<g fill="#fff8ec"><ellipse cx="-2.500" cy="-36" rx="1.250" ry="1.450"/><ellipse cx="2.500" cy="-36" rx="1.250" ry="1.450"/></g><g fill="#3a1f14"><circle cx="-2.500" cy="-36.100" r=".95"/><circle cx="2.500" cy="-36.100" r=".95"/></g><g fill="#ffffff"><circle cx="-2.150" cy="-36.500" r=".3"/><circle cx="2.850" cy="-36.500" r=".3"/></g><path d="M-3.900 -36.200Q-2.500 -38.500 -1.200 -36.400M3.900 -36.200Q2.500 -38.500 1.200 -36.400" fill="none" stroke="#3b2117" stroke-width=".42"/>'
+ '<path d="M-4.300 -38Q-3 -38.900 -1.500 -39.300M4.300 -38Q3 -38.900 1.500 -39.300" fill="none" stroke="#3b2117" stroke-width=".6"/>'
+ '<path d="M-1.450 -31.900C-1.300 -33.700 1.300 -33.700 1.450 -31.900C.9 -32.200 -.9 -32.200 -1.450 -31.900Z" fill="#6b1a18" stroke="#5a2018" stroke-width=".3"/>')
 for s in (-1,1):
     r(f'<ellipse cx="{6*s}" cy=".3" rx="3.600" ry="2.300" fill="#7a2a22"/>',f'<path d="M{5.5*s} -1L{6.3*s} 4" stroke="#fff6e0" stroke-width="2.600"/><ellipse cx="{7*s}" cy="6" rx="3.300" ry="1.900" fill="#7a2a22" transform="rotate({14*s} {7*s} 6)"/>')
 r('translate(20 -5.200)','translate(20.500 -4.200) rotate(-16 -4 -5)')
@@ -19,6 +23,8 @@ def gg(x,y):
     X,Y=-x*1.1,y*1.1; a=math.radians(INC); return MX+X*math.cos(a)-Y*math.sin(a),GY+X*math.sin(a)+Y*math.cos(a)
 C='#2b0910'
 sil=re.sub(r'(fill|stroke)="#[0-9a-f]{6}"',lambda m:f'{m[1]}="{C}"',M); sil=re.sub(r' opacity="[^"]*"','',sil)
+GOTA='<path d="M0 -1.500C1 -.2 1.100 .9 0 1C-1.100 .9 -1 -.2 0 -1.500Z" fill="#eaf7fc" opacity=".92"/>'
+r('<circle cx="6.300" cy="-39" r="1.100" fill="#c5301f"/>',''.join(f'<g transform="translate({x} {y}) rotate({a})">{GOTA}</g>' for x,y,a in ((-3.500,-33.500,8),(3.500,-33.500,-8)))+'<circle cx="6.300" cy="-39" r="1.100" fill="#c5301f"/>')
 SX,SY,s=57,167,1.27
 sombra=f'<g opacity=".86"><g transform="translate({SX} {SY}) rotate({INC}) scale({-s} {s})">{sil}</g></g>'
 # cruzeta mais inclinada
