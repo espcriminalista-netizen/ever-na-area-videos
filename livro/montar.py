@@ -17,7 +17,7 @@ await b.close()})()"""%(R,R)
 def gera(pags):
     linhas="".join(f'<div class="{"sp" if c=="parte" else ""}"><span>{html.escape(t)}</span><span>{"" if c=="parte" else pags.get(t,"000")}</span></div>' for c,t in tit)
     (R/"_livro.html").write_text(f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>O Limite da Palavra</title><link rel="stylesheet" href="estilo.css"></head><body>
-<div class="rosto"><div class="t">O Limite<br>da Palavra</div><div class="s">A defesa diante da especial relevância</div></div>
+<div class="rosto"><div class="t">O Limite<br>da Palavra</div><div class="s">Como revelar falsas memórias com respeito a quem acredita nelas</div></div>
 <div class="cred"><p>{AVISO}</p><p>Versão preliminar para revisão do autor.</p></div>
 <div class="sum"><h1>Sumário</h1>{linhas}</div>{corpo}</body></html>''',encoding="utf8")
     subprocess.run(["node","-e",JS],check=True)

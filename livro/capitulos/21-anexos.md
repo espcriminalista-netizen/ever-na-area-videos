@@ -10,7 +10,8 @@
 - Requeri preservação de imagens e registros.
 - Ouvi o cliente e registrei as orientações por escrito.
 - Defini a frase-mestra.
-- Comecei a matriz de versões.
+- Comecei a matriz de versões e a linha da contaminação.
+- Localizei o marco zero.
 - Avaliei assistente técnico e quesitos.
 :::
 
@@ -66,6 +67,15 @@ Preencha com as palavras exatas, entre aspas, e a folha ou o minuto. Escreva "na
 
 **Movimentos:** P, permanência; + acréscimo; − supressão; ↑ conversão de dúvida em certeza.
 
+## Linha da contaminação
+
+| Data | Contato | Dizia antes | Recebeu | Passou a dizer |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
 # Anexo C. Ficha do bloco {.cap}
 
 | Campo | Preenchimento |
@@ -83,7 +93,7 @@ Preencha com as palavras exatas, entre aspas, e a folha ou o minuto. Escreva "na
 
 # Anexo D. Banco de perguntas {.cap}
 
-Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 3. O banco serve para lembrar temas, não para substituir o roteiro.
+Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 6. O banco serve para lembrar temas, não para substituir o roteiro.
 
 ## Percepção
 
@@ -107,6 +117,14 @@ Nenhuma destas perguntas deve ser usada sem passar pelo filtro do Capítulo 3. O
 - *Viu alguma fotografia antes de ir à delegacia?*
 - *Quantas fotografias foram mostradas?*
 - *Disseram algo depois que a senhora indicou?*
+
+## Origem da lembrança
+
+- *Isso a senhora viu ou lhe contaram?*
+- *Já se lembrava disso naquele dia?*
+- *Em que momento essa lembrança surgiu?*
+- *O que lhe perguntaram antes de a senhora dizer isso?*
+- *Quem mencionou primeiro?*
 
 ## Relatos anteriores
 
@@ -203,7 +221,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ## Legislação
 
 - Constituição da República, art. 5º, LV, LVI e LVII.
-- Código de Processo Penal: arts. 155, 156, 158 a 159, 158-A a 158-F, 201, 203, 209, 212, 217, 226, 382, 384, 386, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
+- Código de Processo Penal: arts. 155, 156, 158 a 159, 158-A a 158-F, 201, 203, 207, 209, 210, 212, 217, 226, 382, 384, 386, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
 - Código Penal: arts. 14, 15, 25, 121-A, 147, 157, 158, 213, 217-A, 225, 234-B, 344 e 345.
 - Lei 8.906/1994, Estatuto da Advocacia.
 - Lei 11.340/2006, Lei Maria da Penha.
@@ -221,7 +239,18 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ## Psicologia do testemunho e protocolos
 
 - BARTLETT, Frederic C. *Remembering: a study in experimental and social psychology*. 1932.
+- BERNSTEIN, Daniel M.; LOFTUS, Elizabeth F. *How to tell if a particular memory is true or false*. 2009.
+- BREWIN, Chris R.; ANDREWS, Bernice. *Creating memories for false autobiographical events in childhood: a systematic review*. 2017.
+- CECI, Stephen J.; BRUCK, Maggie. *Jeopardy in the courtroom: a scientific analysis of children's testimony*. 1995.
+- GABBERT, Fiona; MEMON, Amina; ALLAN, Kevin. *Memory conformity: can eyewitnesses influence each other's memories for an event?* 2003.
+- GARRY, Maryanne et al. *Imagination inflation: imagining a childhood event inflates confidence that it occurred*. 1996.
+- JOHNSON, Marcia K.; HASHTROUDI, Shahin; LINDSAY, D. Stephen. *Source monitoring*. 1993.
+- LOFTUS, Elizabeth F.; PICKRELL, Jacqueline E. *The formation of false memories*. 1995.
+- McNALLY, Richard J. et al. *Psychophysiological responding during script-driven imagery in people reporting abduction by space aliens*. 2004.
+- ROEDIGER, Henry L.; McDERMOTT, Kathleen B. *Creating false memories: remembering words not presented in lists*. 1995.
+- WADE, Kimberley A. et al. *A picture is worth a thousand lies: using false photographs to create false childhood memories*. 2002.
 - LOFTUS, Elizabeth F.; PALMER, John C. *Reconstruction of automobile destruction: an example of the interaction between language and memory*. 1974.
+- STEIN, Lilian Milnitsky (org.). *Falsas memórias: fundamentos científicos e suas aplicações clínicas e jurídicas*. 2010.
 - STEIN, Lilian Milnitsky (coord.). *Avanços científicos em Psicologia do Testemunho aplicados ao Reconhecimento Pessoal e aos Depoimentos Forenses*. Série Pensando o Direito, Ministério da Justiça, 2015.
 - WELLS, Gary L.; BRADFIELD, Amy L. *"Good, you identified the suspect": feedback to eyewitnesses distorts their reports of the witnessing experience*. 1998.
 - CNJ. *Protocolo para Julgamento com Perspectiva de Gênero*.
@@ -230,8 +259,9 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 ::: conferir
 **Antes de publicar**
 
-1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 3 pela redação oficial das teses.
-2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 11.
-3. Capítulo 13: localizar o julgado do STJ sobre oitiva para retratação.
-4. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
+1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 6 pela redação oficial das teses.
+2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 16.
+3. Capítulo 18: localizar o julgado do STJ sobre oitiva para retratação.
+4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 5 e 18.
+5. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
 :::

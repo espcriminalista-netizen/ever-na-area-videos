@@ -1,6 +1,14 @@
 # Antes de começar {.pre}
 
-Este livro interroga quem o lê.
+Há pessoas que acusam um inocente sem mentir. Lembram-se do que não aconteceu, ou põem o rosto errado naquilo que aconteceu. Alguém lhes fez uma pergunta, mostrou uma fotografia, sugeriu um nome. A sugestão entrou, criou raiz e passou a doer como lembrança.
+
+Este livro ensina a defesa a revelar essas falsas memórias nos crimes violentos, em que a palavra da suposta vítima tem especial relevância. E ensina a fazê-lo com respeito, porque quem acredita no que diz não é adversário nem mentiroso.
+
+Um limite, desde já: nem todo relato contestado é falsa memória, e a maior parte das lembranças merece crédito. O método serve para descobrir **quando** há contaminação demonstrável. Quando não há, ele manda procurar outra defesa.
+
+## Como o livro funciona
+
+Ele interroga quem o lê.
 
 Cada capítulo abre com perguntas fechadas, daquelas que pedem sim ou não. Responda com honestidade, de preferência em voz alta. Algumas vão incomodar. É proposital: quem nunca sentiu o peso de uma pergunta bem construída dificilmente saberá construir uma.
 
@@ -8,7 +16,7 @@ O tratamento será "o senhor", porque é assim que a sala de audiências costuma
 
 Três avisos sobre o que vem a seguir.
 
-**As histórias são fictícias.** Lívia, Caio, Álvaro, Nádia, Sônia, Otávio, Rafael e todos os demais personagens foram inventados para ensinar. Nenhum deles representa pessoa ou processo real.
+**As histórias são fictícias.** Lívia, Caio, Álvaro, Clara, Nádia, Sônia, Otávio, Rafael e todos os demais personagens foram inventados para ensinar. Nenhum deles representa pessoa ou processo real.
 
 **O direito não é fictício.** Leis, súmulas e julgados citados existem fora destas páginas. Onde a redação oficial precisa ser confirmada antes de ir para uma petição, o texto avisa. Lei muda e jurisprudência também: confira sempre a versão vigente na data do seu ato.
 
@@ -18,9 +26,9 @@ Três avisos sobre o que vem a seguir.
 
 | Prazo até a audiência | O que ler | O que fazer |
 |---|---|---|
-| 30 dias ou mais | O livro inteiro, na ordem | Matriz de versões, requerimentos de prova, roteiro completo |
-| 7 dias | Capítulos 3 a 8 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
-| 24 horas | Capítulos 3 e 7, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
+| 30 dias ou mais | O livro inteiro, na ordem | Linha da contaminação, matriz de versões, requerimentos de prova, roteiro completo |
+| 7 dias | Capítulos 5 a 13 e o capítulo do seu crime | Matriz de versões e roteiro com até cinco objetivos |
+| 24 horas | Capítulos 6, 10 e 12, o capítulo do seu crime e o Anexo A | Escolher os três pontos que importam e cortar o resto |
 
 # A primeira audiência {.pre}
 
