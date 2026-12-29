@@ -38,13 +38,13 @@ Ninguém ali quis fazer mal a Tício. Ninguém ali quis fazer mal a Mévia. E, n
 
 O advogado que olhar só para o dedo vai atacar a criança. Este livro ensina a olhar para cima, seguir o fio e encontrar a mão.
 
-Mévia e Tício voltam no Capítulo 20.
+Mévia e Tício voltam no Capítulo 17.
 
 # Antes de começar {.pre}
 
 Há pessoas que acusam um inocente sem mentir. Lembram-se do que não aconteceu, ou põem o rosto errado naquilo que aconteceu. Alguém lhes fez uma pergunta, mostrou uma fotografia, sugeriu um nome. A sugestão entrou, criou raiz e passou a doer como lembrança.
 
-Este livro instrui a defesa a desmascarar essas falsas memórias nos crimes violentos, em que a palavra da suposta vítima tem especial relevância. A estratégia é prática: rastrear por onde a informação entrou, conduzir investigação defensiva, ir ao local do fato, ouvir quem ninguém ouviu e, em audiência, interpelar com respeito, persuasão e combatividade.
+Este livro instrui a defesa a desmascarar essas falsas memórias em três grupos de crimes nos quais a palavra da suposta vítima tem especial relevância: **o estupro, a violência doméstica e o homicídio, com o feminicídio**. A estratégia é prática: rastrear por onde a informação entrou, conduzir investigação defensiva, ir ao local do fato, ouvir quem ninguém ouviu e, em audiência, interpelar com respeito, persuasão e combatividade.
 
 O respeito não é enfeite. Quem carrega uma falsa memória acredita que tudo aconteceu. Desmascara-se a memória, nunca a pessoa.
 

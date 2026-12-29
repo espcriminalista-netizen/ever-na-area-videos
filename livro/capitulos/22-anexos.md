@@ -272,7 +272,7 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 
 - Constituição da República, art. 5º, LV, LVI e LVII.
 - Código de Processo Penal: arts. 7º, 155, 156, 157, 158 a 159, 158-A a 158-F, 201, 203, 206, 207, 208, 209, 210, 212, 217, 226, 382, 384, 386, 396-A, 400, 400-A, 402, 403, 405, 413 a 415, 419, 473, 474-A, 478, 479, 563, 571, 572, 593 e 621.
-- Código Penal: arts. 14, 15, 25, 121-A, 147, 147-A, 150, 154-A, 157, 158, 213, 217-A, 225, 234-B, 307, 343, 344, 345 e 347.
+- Código Penal: arts. 14, 15, 25, 121, 121-A, 147, 147-A, 150, 154-A, 213, 215-A, 217-A, 225, 234-B, 307, 343, 344 e 347.
 - Código de Processo Civil, art. 384.
 - Lei 9.296/1996, interceptações.
 - Lei 12.527/2011, acesso à informação.
@@ -282,15 +282,17 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 - Lei 11.340/2006, Lei Maria da Penha.
 - Lei 12.318/2010, alienação parental, alterada pela Lei 14.340/2022.
 - Lei 13.431/2017, sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência.
+- Lei 13.104/2015, que criou a qualificadora do feminicídio.
 - Lei 14.245/2021, que incluiu os arts. 400-A e 474-A no CPP.
-- Lei 14.994/2024.
+- Lei 14.994/2024, que tornou o feminicídio crime autônomo.
+- Lei 15.353/2026, que alterou o art. 217-A do Código Penal.
 - Resoluções CNJ 299/2019, 484/2022 e 492/2023.
 - Provimento 188/2018 do Conselho Federal da OAB.
 
 ## Jurisprudência
 
 - STF: ADI 4424; ADPF 779; ADPF 1107; ARE 1.541.125/SC (Tema 1.451); Tema 237; Súmula 279; Súmula Vinculante 14.
-- STJ: HC 598.886/SC; Tema 1.258; Súmulas 7, 542, 588, 589 e 593.
+- STJ: HC 598.886/SC; Temas 1.121, 1.258 e 1.260; Súmulas 7, 542, 588, 589 e 593.
 
 ## Psicologia do testemunho e protocolos
 
@@ -315,9 +317,10 @@ Declaro que fui orientado a: não manter contato, direto ou por terceiros, com *
 **Antes de publicar**
 
 1. ADPF 1107 e Tema 1.451: substituir as sínteses do Capítulo 8 pela redação oficial das teses.
-2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 18.
-3. Capítulo 20: localizar o julgado do STJ sobre oitiva para retratação; conferir a Lei 12.318/2010, com a redação da Lei 14.340/2022, e os fatos do caso Escola Base.
-4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4 e 20.
+2. Tema 1.258 do STJ: transcrever as teses oficiais no Capítulo 16. Tema 1.121: conferir a tese citada no Capítulo 17.
+3. Capítulo 17: localizar o julgado do STJ sobre oitiva para retratação; conferir a Lei 12.318/2010, com a redação da Lei 14.340/2022, e os fatos do caso Escola Base.
+4. Estudos de psicologia: conferir no original os dados e as referências citados nos Capítulos 2 a 4, 16, 17 e 19.
 5. Provimento 188/2018 da OAB: conferir o texto antes de aplicar os Capítulos 5 a 7.
-6. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
+6. Capítulo 19: transcrever as teses do Tema 1.260 e verificar o andamento da repercussão geral no STF; conferir a pena e a redação do art. 121-A.
+7. Demais dispositivos e súmulas: conferir a redação vigente na data da publicação, em especial os arts. 147 e 217-A do Código Penal.
 :::
